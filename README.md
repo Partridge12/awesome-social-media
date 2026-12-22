@@ -26,6 +26,7 @@
 
 ## Social Media Management Tools
 - [Hootsuite](https://hootsuite.com) - Manage and schedule posts across multiple social media platforms.
+- [PostEverywhere](https://posteverywhere.ai) - Schedule and cross-post content simultaneously to LinkedIn, X, TikTok, Instagram, YouTube, and Threads.
 - [Buffer](https://buffer.com) - Plan, create, and schedule content for social media.
 - [Sprout Social](https://sproutsocial.com) - Social media management and analytics platform.
 - [Later](https://later.com) - Visual social media planner and scheduler.
